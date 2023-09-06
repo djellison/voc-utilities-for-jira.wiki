@@ -1,4 +1,4 @@
-![VOC Volume](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/voc-72.png)
+![VOC Volume](https://github.com/djellison/voc-utilities-for-jira/blob/master/wiki/img/voc-72.png)
 
 ### Support Request Issue Type
 - Create the issue type "Support Request" with the description "Customer facing issues reported from the field"
@@ -34,7 +34,7 @@ Click the "**VOC Volume**" link on the System Administration "Add-on" tab to vie
 
 ### Scope
 - [] Enable "VOC Volume" and "VOC Issue Guidance" web panels in issues linked to Support Requests.
-![Scope](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20Scope.png)
+![Scope](https://github.com/djellison/voc-utilities-for-jira/blob/master/wiki/img/Config%20Scope.png)
 - Add "VOC issueType JQL" to limit the issues web panels can appear, for example...
 ```markdown
 issuetype in (Defect,Bug,Story)
@@ -49,25 +49,25 @@ category in ("core applications","internal applications")
 Currently the necessary custom fields need to be added manually. See the chart above for the list. This configuration page lists the status of all the customer tracking Number fields, their respective Text label fields, and VOC Volume guidance level sentiment select field.
 
 If the fields are **not** present they will be red...
-![Custom Fields missing](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20Fields%20Red.png)
+![Custom Fields missing](https://github.com/djellison/voc-utilities-for-jira/blob/master/wiki/img/Config%20Fields%20Red.png)
 
 If all the fields are present they will be green...
-![Custom Fields present](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20Fields%20Green.png)
+![Custom Fields present](https://github.com/djellison/voc-utilities-for-jira/blob/master/wiki/img/Config%20Fields%20Green.png)
 
 ### Banner Labels
 - Tune the text that appears in the banner labels for (High, Medium, Low)
-![Banner Labels](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20Banner%20Labels.png)
+![Banner Labels](https://github.com/djellison/voc-utilities-for-jira/blob/master/wiki/img/Config%20Banner%20Labels.png)
 
 ### VOC Severity
 - Confirm (optionally [] create) the "VOC Severity" select list field and it's list values.
   - Before the field exists (click Create to create this field on the next Save)
-![VOC Severity - Red](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20VOC%20Severity%20Red.png)
+![VOC Severity - Red](https://github.com/djellison/voc-utilities-for-jira/blob/master/wiki/img/Config%20VOC%20Severity%20Red.png)
   - After the field is created
-![VOC Severity - Green](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20VOC%20Severity%20Green.png)
+![VOC Severity - Green](https://github.com/djellison/voc-utilities-for-jira/blob/master/wiki/img/Config%20VOC%20Severity%20Green.png)
 
 ### Gadget Caching
 - Manage memcached client
   - Click "[] Enable memcached client for VOC defect chart gadgets" to toggle cache for the calculated results per month. When enabled, each month already calculated will not be recaculated when refreshed or rerun after changing parameters in each defect gadget configuration.
   - Server Host (defaults to "localhost") is the location where the memcached server is running. 
   - Server Port (defaults to 11211)
-See the following section for setup details: https://github.com/constantcontact/voc-utilities-for-jira/wiki/Contributor-Setup#memcached
+See the following section for setup details: https://github.com/djellison/voc-utilities-for-jira/wiki/Contributor-Setup#memcached
